@@ -1,0 +1,32 @@
+[
+  {
+    "id": "civil-code",
+    "url": "https://tjca.miit.gov.cn/zwgk/zcwj/flfg/art/2020/art_20cf1a2e1b854924b5caa744c8045d1f.html",
+    "status": "failed",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+  },
+  {
+    "id": "contract-interpretation",
+    "url": "https://www.court.gov.cn/fabu/xiangqing/419382.html",
+    "status": "failed",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1000)>"
+  },
+  {
+    "id": "contract-interpretation",
+    "url": "https://wb.flk.npc.gov.cn/sfjs/PDF/9e73524c143943bab6cc78716bbc4cba.pdf",
+    "status": "failed",
+    "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "id": "technology-whitepaper",
+    "url": "https://nsfy.gzcourt.gov.cn/uploads/file1/20240627/667d1334280de.pdf",
+    "status": "failed",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1000)>"
+  },
+  {
+    "id": "creative-case",
+    "url": "https://www.shyp.gov.cn/shypq/xwzx-bmdt/20250423/478998.html",
+    "status": "failed",
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1000)>"
+  }
+]

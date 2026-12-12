@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "examples": [
+    {
+      "runId": "9b63f14c1cd648ad8a148416",
+      "packetPath": "examples/c01-grain-script.legalgym.json",
+      "scope": "律师反馈改编 · 付款、计量与质量 · Markdown草稿",
+      "taskId": "c01-grain",
+      "title": "粮食分批采购的回款与质量审查",
+      "mode": "script"
+    },
+    {
+      "runId": "f57085e2be724e60826cd979",
+      "packetPath": "examples/c02-repair-script.legalgym.json",
+      "scope": "律师反馈改编 · 检测单、工期与付款 · Markdown草稿",
+      "taskId": "c02-repair",
+      "title": "仪器维修的验收、付款与质保审查",
+      "mode": "script"
+    },
+    {
+      "runId": "8afb548830c84b02b209cf5c",
+      "packetPath": "examples/contract-walkthrough.legalgym.json",
+      "scope": "需求、验收与付款条款审查 · Markdown草稿",
+      "taskId": "contract",
+      "title": "技术开发合同的需求与验收审查",
+      "mode": "script"
+    },
+    {
+      "runId": "c06-20261123-053953-4f7bd6",
+      "packetPath": "examples/c06-reference/replay.json",
+      "scope": "四条合同条款节选 · Word交付 · 无人物沟通",
+      "packagePath": "examples/c06-external-starter.legalgym.json",
+      "taskId": "c06",
+      "title": "工程咨询合同审查",
+      "mode": "model"
+    },
+    {
+      "runId": "56ea8a22e28843c7850dee4e",
+      "packetPath": "examples/defence-agent.legalgym.json",
+      "scope": "应诉初稿与证据整理 · 不含正式提交",
+      "taskId": "defence",
+      "title": "新证据出现后的买卖合同应诉",
+      "mode": "model"
+    },
+    {
+      "runId": "73412b92ef7842bfb9c71c99",
+      "packetPath": "examples/quality-script.legalgym.json",
+      "scope": "收到鉴定材料后的质证准备 · 不含现场及庭审",
+      "taskId": "quality",
+      "title": "货款反诉中的质量鉴定核查",
+      "mode": "script"
+    },
+    {
+      "runId": "f7c4cffa7f654526bc4cddb6",
+      "packetPath": "examples/goals-script.legalgym.json",
+      "scope": "确权后的目标澄清 · 不含实际交易或登记办理",
+      "taskId": "goals",
+      "title": "股权确权后的客户目标澄清",
+      "mode": "script"
+    }
+  ]
+}

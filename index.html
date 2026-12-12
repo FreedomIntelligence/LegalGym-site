@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="LegalGym is a work environment for legal agents in Chinese mainland practice: connect your own agent, run document checks, contract revisions, and deliveries, and review the run record.">
+  <meta name="theme-color" content="#102523">
+  <title>LegalGym · A work environment for legal agents</title>
+  <link rel="alternate" hreflang="en" href="https://freedomintelligence.github.io/LegalGym-site/">
+  <link rel="alternate" hreflang="zh-CN" href="https://freedomintelligence.github.io/LegalGym-site/index.zh.html">
+  <link rel="alternate" hreflang="x-default" href="https://freedomintelligence.github.io/LegalGym-site/">
+  <link rel="stylesheet" href="styles.css?v=20261130-contact-v2">
+  <link rel="stylesheet" href="lab/replay.css?v=20261130-checklist-v1">
+  <script defer src="app.js?v=20261212-i18n-v4"></script>
+  <script defer src="lab/word-pager.js?v=20261130-checklist-v1"></script>
+<link rel="stylesheet" href="replay-player/embed.css?v=20261130-checklist-v1"><script defer src="replay-player/host.js?v=20261130-checklist-v1"></script><script defer src="replay-player/home.js?v=20261130-checklist-v1"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="LegalGym home"><i aria-hidden="true"></i><span>LegalGym<small>Legal agent work environment</small></span></a>
+      <nav aria-label="Main">
+        <a href="#replay">Examples</a>
+        <a href="#method">Review design</a>
+        <a href="resource-room/">Resource room</a>
+
+        <a class="nav-run" href="lab/?ui=20261130-checklist-v1" target="_blank" rel="noopener">Open the lab</a>
+        <a class="nav-join" href="#join">Contribute</a>
+        <a class="nav-lang" href="index.zh.html" hreflang="zh-CN" lang="zh-CN">中文</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section id="top" class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <h1>From a client brief<br>to reviewable delivery</h1>
+          <div class="hero-lead">
+            <p><strong>LegalGym is a virtual legal work environment built from interviews with practising lawyers.</strong></p>
+            <p>Starting with Chinese mainland contract review, it covers document reading, on-demand verification, client communication, and document delivery. Seven saved workflow examples are available to watch, and you can run your own agent locally.</p>
+          </div>
+          <div class="hero-actions"><a class="button primary run-cta" href="#replay">Watch workflow replays</a><a class="button outline" href="lab/?ui=20261130-checklist-v1">Open the lab</a></div>
+        </div>
+        <figure class="hero-visual concept-visual">
+          <img src="assets/legal-agent-workspace.svg" alt="Concept illustration of the legal agent workspace: client instructions, retrieved materials, and contract revision" fetchpriority="high" width="1440" height="1080">
+          <figcaption><div>Make legal workflows executable<small>Concept illustration · tasks, tools, evidence, deliverables</small></div></figcaption>
+        </figure>
+      </div>
+      <ol class="wrap phases" aria-label="Stages of a legal matter">
+        <li><span>Brief</span><small>Clarify the goal and the scope</small></li>
+        <li><span>Verify</span><small>Query, gather evidence, confirm</small></li>
+        <li><span>Draft</span><small>Revise clauses or draft documents</small></li>
+        <li><span>Deliver</span><small>Hand over drafts, grounds, and open items</small></li>
+      </ol>
+    </section>
+
+    <section id="replay" class="section wrap">
+      <div class="section-head"><div><p class="section-label">Workflow replays</p><h2>See how an agent verifies, communicates, and revises</h2></div></div>
+      <p id="home-replay-note">Seven examples cover contract review, a sales-contract defence, appraisal cross-examination preparation, and goal clarification. Model runs and scripted demonstrations are labelled separately, and each scope ends at the draft delivered in that run. The replay player and the lab interface are currently in Chinese.</p>
+      <div class="home-replay-actions"><label for="home-example">View a saved run</label><select id="home-example"><option value="c01-grain">Grain procurement — payment and quality review · scripted demo</option><option value="c02-repair">Instrument repair — acceptance, payment, warranty · scripted demo</option><option value="contract">Technology development — requirements and acceptance · scripted demo</option><option value="c06">Engineering consultancy contract review · model run</option><option value="defence">Sales-contract defence after new evidence · model run</option><option value="quality">Quality appraisal review in a payment counterclaim · scripted demo</option><option value="goals">Client goals after an equity-ownership ruling · scripted demo</option></select><button id="home-play-example" class="button primary">Play replay</button></div>
+      <div id="home-replay-window"></div><p><a href="lab/?ui=20261130-checklist-v1">Open the lab for logs and deliverables</a> · <a href="resource-room/">Open the resource room</a> · <a download href="assets/c06-contract-redline.docx">Download the C06 revised Word file</a></p>
+    </section>
+
+    <section id="method" class="method">
+      <div class="wrap section">
+        <div class="section-head">
+          <div><p class="section-label">Delivery and review</p><h2>Check the process and the deliverable against the business goal</h2></div>
+          <p>Tasks are designed from lawyer questionnaires and earlier collaboration. Evaluation is a downstream use: expert review of materials, communication, and deliverables. The current examples do not yet have lawyer-calibrated reference answers or official scores.</p>
+        </div>
+        <div class="criteria">
+          <article><h3>Do the facts and the evidence corroborate each other</h3><p>Check the parties, document versions, performance records, and original sources. Separate established facts, client statements, and unverified leads. The number of queries, and whether they hit, does not establish the quality of the work on its own.</p></article>
+          <article><h3>Does the work match the business goal and the authority granted</h3><p>For contract tasks, check whether changes are needed, what they should cover, and where the client stands. For litigation or communication tasks, check the evidence, the options, and the boundaries of authority. Items that a comment can flag for confirmation need not always become rewrites.</p></article>
+          <article><h3>Does the deliverable match the matter and the stage of work</h3><p>Check whether the redline, evidence list, or client letter can be picked up and reviewed, and whether missing materials and open commercial terms are clear. C06 currently exports a Word excerpt; the other examples deliver Markdown drafts. Full Word handling still needs to be extended.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="join" class="section wrap join">
+      <div class="join-intro"><p class="section-label">Build with us</p><h2>Share feedback<br>and help improve LegalGym</h2><p>Want the materials, want to join expert review, have a suggestion, or want to collaborate on research? Pick the matching entry point; we reply from 225040304@link.cuhk.edu.cn.</p></div>
+      <div class="join-paths">
+        <article><div><h3>Get materials · join review</h3><p>Request lawyer questionnaires, cases, or evaluation checklists, and take part in filling them in and in reviewing materials. Please state what you need and what it is for.</p></div><button type="button" class="text-link" data-join="legal">Request questionnaires and materials</button></article>
+        <article><div><h3>Send feedback · build together</h3><p>Report problems with the site, the cases, or the evaluation design; discuss agent integration, scenario co-design, or comparative experiments.</p></div><button type="button" class="text-link" data-join="partner">Share feedback or discuss collaboration</button></article>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><strong>LegalGym</strong><span>A work environment for legal agents in Chinese mainland practice</span><a href="index.zh.html" hreflang="zh-CN" lang="zh-CN">中文</a><a href="#top">Back to top</a></div></footer>
+
+  <dialog id="join-dialog" aria-labelledby="join-title" aria-describedby="join-description">
+    <form method="dialog" class="dialog-top"><h2 id="join-title"></h2><button type="submit" aria-label="Close">×</button></form>
+    <p id="join-description"></p>
+    <p class="contact-email"><a id="join-email" href="mailto:225040304@link.cuhk.edu.cn">225040304@link.cuhk.edu.cn</a></p>
+    <p>Please include the following so we can reply:</p>
+    <ul class="contact-requirements">
+      <li><strong>Name</strong></li>
+      <li><strong>Institution</strong></li>
+      <li><strong>Institutional email</strong></li>
+    </ul>
+    <p id="join-details"></p>
+    <div class="dialog-actions"><a class="button dark" id="open-feedback-email" href="mailto:225040304@link.cuhk.edu.cn">Open mail client</a></div>
+  </dialog>
+</body>
+</html>

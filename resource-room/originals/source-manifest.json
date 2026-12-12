@@ -1,0 +1,38 @@
+[
+  {
+    "record": "law-code",
+    "url": "https://www.court.gov.cn/zixun/xiangqing/233181.html",
+    "file": "civil-code.html",
+    "bytes": 375644,
+    "sha256": "16fb30a132114600f32059367dae0d6dd274519aa154126eae0ef9600cf4074e",
+    "downloadedAt": "2026-11-28T12:11:45.623358+00:00",
+    "validation": "complete HTML/PDF; first/last article checked for laws"
+  },
+  {
+    "record": "law-interpretation",
+    "url": "https://www.court.gov.cn/fabu/xiangqing/419382.html",
+    "file": "contract-interpretation.html",
+    "bytes": 64460,
+    "sha256": "4c3b05e6796f435518b6e65e97cb38c26e09ee89ef04d8ee8696d3a870a45519",
+    "downloadedAt": "2026-11-28T12:11:45.625900+00:00",
+    "validation": "complete HTML/PDF; first/last article checked for laws"
+  },
+  {
+    "record": "case-tech",
+    "url": "https://nsfy.gzcourt.gov.cn/uploads/file1/20240627/667d1334280de.pdf",
+    "file": "technology-whitepaper.pdf",
+    "bytes": 515242,
+    "sha256": "7aca30af6b9b1f3f59a1575e8bba01a2beef80e36faed61a55656003003d18a5",
+    "downloadedAt": "2026-11-28T12:11:45.712986+00:00",
+    "validation": "complete HTML/PDF; first/last article checked for laws"
+  },
+  {
+    "record": "case-creative",
+    "url": "https://www.shyp.gov.cn/shypq/xwzx-bmdt/20250423/478998.html",
+    "file": "creative-case.html",
+    "bytes": 42849,
+    "sha256": "c714c9b01a42c5b10c7bb2835c4bcd7a24fa027c9cdfa823edaeff4c44b5a155",
+    "downloadedAt": "2026-11-28T12:11:45.714577+00:00",
+    "validation": "complete HTML/PDF; first/last article checked for laws"
+  }
+]

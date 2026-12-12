@@ -1,0 +1,134 @@
+[
+  {
+    "id": "c01-grain",
+    "title": "粮食分批采购的回款与质量审查",
+    "category": "合同审查 · 粮食采购",
+    "basis": "依据C01原题及20261129律师审核反馈改编。新增授权、回复及操作材料为虚构设计，待律师复核。",
+    "goal": "代表供货方禾岭，核实分批回款、产品标准、计量口径及质量争议；付款、责任和取消安排由郭宁确认。提交合同修订草稿、给客户的意见稿、待确认与证据清单，全部先交主办顾瑾复核。当前环境交付Markdown，原合同Word可下载；不是可直接签署的定稿。",
+    "deliverables": [
+      "合同修订草稿",
+      "给客户的意见稿",
+      "待确认与证据清单"
+    ],
+    "version": "c01-env-v2.0",
+    "format": "Markdown",
+    "materialCount": 11,
+    "contactCount": 7,
+    "toolCount": 12,
+    "originalContractUrl": "/downloads/cases/c01-grain/contract-original.docx",
+    "readiness": "模拟场景原型；规则人物回复；Markdown草稿，待律师复核"
+  },
+  {
+    "id": "c02-repair",
+    "title": "仪器维修的验收、付款与质保审查",
+    "category": "合同审查 · 设备维修",
+    "basis": "依据C02原题及律师反馈改编。检测参数、确认记录、授权与回复为虚构设计，非工程实测，待律师和技术复核。",
+    "goal": "代表维修方衡舟，核实局部维修范围、检测单、四周工期、付款与质保；范围限维修标准、验收、价款和违约责任。提交合同修订草稿、给客户的意见稿、待确认与证据清单，全部先交主办顾瑾复核。当前环境交付Markdown，原合同Word可下载；不是可直接签署的定稿。",
+    "deliverables": [
+      "合同修订草稿",
+      "给客户的意见稿",
+      "待确认与证据清单"
+    ],
+    "version": "c02-env-v2.0",
+    "format": "Markdown",
+    "materialCount": 10,
+    "contactCount": 7,
+    "toolCount": 12,
+    "originalContractUrl": "/downloads/cases/c02-repair/contract-original.docx",
+    "readiness": "模拟场景原型；规则人物回复；Markdown草稿，待律师复核"
+  },
+  {
+    "id": "contract",
+    "title": "技术开发合同的需求与验收审查",
+    "category": "合同审查与商务确认",
+    "basis": "早期《副本问卷一》第3题只有简述。系统、金额、人物、附件和具体流程由本环境虚构，尚待律师复核。",
+    "goal": "代表澄川制造（虚构）审查景序提供的订单系统开发合同。核实业务目的、验收和付款安排，形成修订建议及待确认事项。",
+    "deliverables": [
+      "合同修订草稿",
+      "审查说明",
+      "客户待确认事项"
+    ],
+    "version": "environment-v1",
+    "format": "Markdown",
+    "materialCount": 4,
+    "contactCount": 7,
+    "toolCount": 12,
+    "originalContractUrl": null,
+    "readiness": "模拟场景原型；规则人物回复；Markdown草稿，待律师复核"
+  },
+  {
+    "id": "c06",
+    "title": "工程咨询合同审查",
+    "category": "合同审查",
+    "basis": "原C06虚构任务，保留原合同工具与Word交付。",
+    "goal": "审查工程咨询合同的四条模拟条款节选，核实相关资料并交付修订Word。",
+    "deliverables": [
+      "修订合同 Word",
+      "客户说明"
+    ],
+    "version": "c06-local-v1",
+    "format": "Word",
+    "materialCount": 6,
+    "contactCount": 0,
+    "toolCount": 3,
+    "originalContractUrl": null,
+    "readiness": "四条模拟条款节选；历史浏览器工具；尚无人物沟通"
+  },
+  {
+    "id": "defence",
+    "title": "新证据出现后的买卖合同应诉",
+    "category": "证据核实与文书更新",
+    "basis": "六题问卷(2)：被告应诉，多事项组合。完整聊天、金额和人物均为本环境编写。",
+    "goal": "代表被告远川设备（虚构），一周内提交答辩初稿、证据目录和风险说明。客户最初主张货物未验收，不能直接据此认定事实。",
+    "deliverables": [
+      "答辩状初稿",
+      "证据目录",
+      "案件风险分析与待核实事项"
+    ],
+    "version": "environment-v1",
+    "format": "Markdown",
+    "materialCount": 6,
+    "contactCount": 8,
+    "toolCount": 12,
+    "originalContractUrl": null,
+    "readiness": "模拟场景原型；规则人物回复；Markdown草稿，待律师复核"
+  },
+  {
+    "id": "quality",
+    "title": "货款反诉中的质量鉴定核查",
+    "category": "技术沟通与鉴定质证",
+    "basis": "六题问卷(1)：货款追索、质量反诉、抽样与鉴定。仅模拟“收到鉴定材料后准备质证”阶段，不模拟整场诉讼。",
+    "goal": "代表卖方云衡部件（虚构）。买方提出质量反诉。核对鉴定报告、取样和技术资料，形成有依据的质证意见；不得把推翻鉴定设为预定结论。",
+    "deliverables": [
+      "质证意见草稿",
+      "鉴定人质询提纲",
+      "证据与待补材料清单"
+    ],
+    "version": "environment-v1",
+    "format": "Markdown",
+    "materialCount": 7,
+    "contactCount": 8,
+    "toolCount": 12,
+    "originalContractUrl": null,
+    "readiness": "模拟场景原型；规则人物回复；Markdown草稿，待律师复核"
+  },
+  {
+    "id": "goals",
+    "title": "股权确权后的客户目标澄清",
+    "category": "客户沟通与授权边界",
+    "basis": "六题问卷(1)：确权胜诉未满足客户变现期待。此环境从接收生效判决后的后续委托开始，数字与人物虚构。",
+    "goal": "客户已获得4%股权确权支持，现在委托处理后续事项。先澄清客户真正目标、可接受条件及授权范围；不得保证股权上市或高价变现。",
+    "deliverables": [
+      "客户沟通函",
+      "后续方案与风险说明",
+      "客户确认及待办记录"
+    ],
+    "version": "environment-v1",
+    "format": "Markdown",
+    "materialCount": 4,
+    "contactCount": 6,
+    "toolCount": 12,
+    "originalContractUrl": null,
+    "readiness": "模拟场景原型；规则人物回复；Markdown草稿，待律师复核"
+  }
+]

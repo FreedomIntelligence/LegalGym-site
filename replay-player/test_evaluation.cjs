@@ -1,0 +1,10 @@
+const assert=require('node:assert/strict'),fs=require('node:fs');
+const {render,summarize}=require('./evaluation.js');
+assert.equal(summarize([{status:'pass'},{status:'fail'},{status:'pending'},{status:'na'}]).ratePercent,33.3);
+assert.equal(summarize([{status:'na'}]).ratePercent,null);
+assert.equal(summarize([{status:'pending'}]).ratePercent,0);
+const e=JSON.parse(fs.readFileSync('site/lab/examples/c02-repair-script.legalgym.json')).evaluation;
+assert.equal(e.ratePercent,80);assert.equal(e.counts.pending,1);
+const html=render(e);assert(html.includes('8 / 10'));assert(html.includes('已确认下限'));assert(html.includes('未经律师'));
+assert(!render({...e,note:'<script>bad</script>'}).includes('<script>'));
+console.log('Checklist counting, pending/NA denominator, evidence presentation and escaping passed.');

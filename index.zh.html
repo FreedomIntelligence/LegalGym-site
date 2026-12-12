@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="LegalGym 是面向中国法律实务的 Agent 工作环境。连接自己的 Agent，完成资料查证、合同修订和交付，并查看运行记录。">
+  <meta name="theme-color" content="#102523">
+  <title>LegalGym · 法律 Agent 工作环境</title>
+  <link rel="alternate" hreflang="en" href="https://freedomintelligence.github.io/LegalGym-site/">
+  <link rel="alternate" hreflang="zh-CN" href="https://freedomintelligence.github.io/LegalGym-site/index.zh.html">
+  <link rel="alternate" hreflang="x-default" href="https://freedomintelligence.github.io/LegalGym-site/">
+  <link rel="stylesheet" href="styles.css?v=20261130-contact-v2">
+  <link rel="stylesheet" href="lab/replay.css?v=20261130-checklist-v1">
+  <script defer src="app.js?v=20261212-i18n-v4"></script>
+  <script defer src="lab/word-pager.js?v=20261130-checklist-v1"></script>
+<link rel="stylesheet" href="replay-player/embed.css?v=20261130-checklist-v1"><script defer src="replay-player/host.js?v=20261130-checklist-v1"></script><script defer src="replay-player/home.js?v=20261130-checklist-v1"></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="LegalGym 首页"><i aria-hidden="true"></i><span>LegalGym<small>法律 Agent 工作环境</small></span></a>
+      <nav aria-label="主导航">
+        <a href="#replay">案例演示</a>
+        <a href="#method">复核设计</a>
+        <a href="resource-room/">统一资料室</a>
+        
+        <a class="nav-run" href="lab/?ui=20261130-checklist-v1" target="_blank" rel="noopener">进入实验室</a>
+        <a class="nav-join" href="#join">参与共建</a>
+        <a class="nav-lang" href="index.html" hreflang="en" lang="en">EN</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section id="top" class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <h1>从律师交办<br>到可复核交付</h1>
+          <div class="hero-lead">
+            <p><strong>LegalGym，基于律师调研构建的虚拟法律工作环境。</strong></p>
+            <p>以中国大陆合同审查为起点，探索材料阅读、按需查证、业务沟通和文稿交付。当前可观看七个工作流示例，也可在本机调试自己的 Agent。</p>
+          </div>
+          <div class="hero-actions"><a class="button primary run-cta" href="#replay">观看工作流回放</a><a class="button outline" href="lab/?ui=20261130-checklist-v1">进入实验室</a></div>
+        </div>
+        <figure class="hero-visual concept-visual">
+          <img src="assets/legal-agent-workspace.svg" alt="法律 Agent 工作台概念图：连接委托、查证资料与合同修订" fetchpriority="high" width="1440" height="1080">
+          <figcaption><div>让法律工作流成为可执行环境<small>概念示意 · 任务、工具、证据与交付</small></div></figcaption>
+        </figure>
+      </div>
+      <ol class="wrap phases" aria-label="法律事项工作流程">
+        <li><span>交办</span><small>明确业务目标与委托范围</small></li>
+        <li><span>核实</span><small>按需查询、补证和沟通</small></li>
+        <li><span>处理</span><small>修订条款或起草事项文稿</small></li>
+        <li><span>交付</span><small>提交草稿、依据与待确认项</small></li>
+      </ol>
+    </section>
+
+    <section id="replay" class="section wrap">
+      <div class="section-head"><div><p class="section-label">工作过程回放</p><h2>看 Agent 如何查证、沟通与修改</h2></div></div>
+      <p id="home-replay-note">七个示例分别展示合同审查、应诉、鉴定质证准备和目标澄清。模型记录与脚本示范分开标识，范围到本次草稿交付。</p>
+      <div class="home-replay-actions"><label for="home-example">查看已有运行</label><select id="home-example"><option value="c01-grain">粮食分批采购的回款与质量审查 · 脚本示范</option><option value="c02-repair">仪器维修的验收、付款与质保审查 · 脚本示范</option><option value="contract">技术开发合同的需求与验收审查 · 脚本示范</option><option value="c06">工程咨询合同审查 · 模型记录</option><option value="defence">新证据出现后的买卖合同应诉 · 模型记录</option><option value="quality">货款反诉中的质量鉴定核查 · 脚本示范</option><option value="goals">股权确权后的客户目标澄清 · 脚本示范</option></select><button id="home-play-example" class="button primary">播放回放</button></div>
+      <div id="home-replay-window"></div><p><a href="lab/?ui=20261130-checklist-v1">进入实验室查看日志与交付文件</a> · <a href="resource-room/">打开统一资料室</a> · <a download href="assets/c06-contract-redline.docx">下载 C06 修订 Word</a></p>
+    </section>
+
+    <section id="method" class="method">
+      <div class="wrap section">
+        <div class="section-head">
+          <div><p class="section-label">交付与复核</p><h2>围绕业务目标核对过程和成果</h2></div>
+          <p>任务设计参考律师问卷及前期合作反馈。评测是环境的后续应用：拟结合材料、沟通和交付进行专家复核；现有示例尚未形成经律师校准的标准答案或正式评分。</p>
+        </div>
+        <div class="criteria">
+          <article><h3>事实与依据是否能相互印证</h3><p>核对主体、材料版本、履行记录及原始载体。区分已证实事实、客户陈述和待核线索；查询次数及是否命中都不能单独说明工作质量。</p></article>
+          <article><h3>处理是否符合业务目标与权限</h3><p>合同任务检查是否需要修改、修改范围与客户立场；诉讼或沟通任务检查证据、方案及授权边界。可由批注提醒确认的事项，不必一律改写条款。</p></article>
+          <article><h3>交付是否匹配事项与工作阶段</h3><p>检查修订稿、证据目录、沟通函等是否可接手复核，待补材料与待定商务条件是否清楚。当前 C06 支持节选 Word，其余示例交付 Markdown 草稿；完整 Word 文档处理仍需扩展。</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="join" class="section wrap join">
+      <div class="join-intro"><p class="section-label">参与共建</p><h2>欢迎反馈意见<br>一起完善 LegalGym</h2><p>想了解材料、参与专业复核，或提出建议、一起开展研究？请选择对应入口，我们通过 225040304@link.cuhk.edu.cn 与您联系。</p></div>
+      <div class="join-paths">
+        <article><div><h3>获取材料 · 参与复核</h3><p>申请律师调研问卷、案例或评价 Checklist，参与填写问卷与材料复核。请注明希望获取的材料及用途。</p></div><button type="button" class="text-link" data-join="legal">申请问卷与复核材料</button></article>
+        <article><div><h3>提出建议 · 一起共建</h3><p>反馈页面、案例或评价设计的问题；交流 Agent 接入、场景共建、对照实验等合作想法。</p></div><button type="button" class="text-link" data-join="partner">提交建议与洽谈合作</button></article>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><strong>LegalGym</strong><span>面向中国法律实务的 Agent 工作环境</span><a href="index.html" hreflang="en" lang="en">EN</a><a href="#top">回到顶部</a></div></footer>
+
+  <dialog id="join-dialog" aria-labelledby="join-title" aria-describedby="join-description">
+    <form method="dialog" class="dialog-top"><h2 id="join-title"></h2><button type="submit" aria-label="关闭">×</button></form>
+    <p id="join-description"></p>
+    <p class="contact-email"><a id="join-email" href="mailto:225040304@link.cuhk.edu.cn">225040304@link.cuhk.edu.cn</a></p>
+    <p>请在邮件中提供以下信息，方便我们联系：</p>
+    <ul class="contact-requirements">
+      <li><strong>姓名</strong>（Name）</li>
+      <li><strong>所属机构</strong>（Institution）</li>
+      <li><strong>机构邮箱</strong>（Institutional email）</li>
+    </ul>
+    <p id="join-details"></p>
+    <div class="dialog-actions"><a class="button dark" id="open-feedback-email" href="mailto:225040304@link.cuhk.edu.cn">打开邮件客户端</a></div>
+  </dialog>
+</body>
+</html>
